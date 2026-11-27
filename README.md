@@ -48,7 +48,7 @@ npm start            # http://localhost:3000 을 크롬으로 열기
 
 ## 배포 (예: Render)
 
-- **새 Web Service 설정:** Build `npm ci && npm run prebake`, Start `npm start`, Root Directory `village-call`
+- **새 Web Service 설정:** Build `npm ci && npm run prebake`, Start `npm start` (저장소 최상위가 곧 앱 폴더)
 - **환경변수:** 위 표의 값을 모두 넣습니다. HTTPS는 호스팅이 제공합니다. 마이크는 HTTPS에서만 동작해요.
 - **인스턴스 수:** 사용 제한 카운터가 메모리에 있으므로 **인스턴스 1개**로 운영하세요. 여러 대로 늘리려면 `server/limits.js`의 store를 Redis 같은 공용 저장소로 바꾸면 됩니다.
 
